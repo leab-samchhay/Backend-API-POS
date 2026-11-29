@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Inventory_Stock_and_POS.props" />
+</Project>

@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Delverlp Project\\ASP.NET\\Backend_POS\\Inventory_Stock_and_POS\\wwwroot\\uploads\\logeCategory\\08b3030e-af69-46b4-8b96-13d432cca844.webp",
+      "PackagePath": "staticwebassets\\uploads\\logeCategory\\08b3030e-af69-46b4-8b96-13d432cca844.webp"
+    },
+    {
+      "Id": "D:\\Delverlp Project\\ASP.NET\\Backend_POS\\Inventory_Stock_and_POS\\wwwroot\\uploads\\logeCategory\\afc53018-d6c0-46f3-b955-2c7a3d7d46f4.jpg",
+      "PackagePath": "staticwebassets\\uploads\\logeCategory\\afc53018-d6c0-46f3-b955-2c7a3d7d46f4.jpg"
+    },
+    {
+      "Id": "D:\\Delverlp Project\\ASP.NET\\Backend_POS\\Inventory_Stock_and_POS\\wwwroot\\uploads\\logeCategory\\d07bd21b-ae75-4c5a-8eb8-4f334b021b84.jpg",
+      "PackagePath": "staticwebassets\\uploads\\logeCategory\\d07bd21b-ae75-4c5a-8eb8-4f334b021b84.jpg"
+    },
+    {
+      "Id": "D:\\Delverlp Project\\ASP.NET\\Backend_POS\\Inventory_Stock_and_POS\\wwwroot\\uploads\\logeCategory\\ed791426-9033-48d2-afad-23cf96725b8c.jpg",
+      "PackagePath": "staticwebassets\\uploads\\logeCategory\\ed791426-9033-48d2-afad-23cf96725b8c.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Inventory_Stock_and_POS.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Inventory_Stock_and_POS.props",
+      "PackagePath": "build\\Inventory_Stock_and_POS.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Inventory_Stock_and_POS.props",
+      "PackagePath": "buildMultiTargeting\\Inventory_Stock_and_POS.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Inventory_Stock_and_POS.props",
+      "PackagePath": "buildTransitive\\Inventory_Stock_and_POS.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

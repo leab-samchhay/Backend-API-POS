@@ -1,0 +1,6 @@
+@Inventory_Stock_and_POS_HostAddress = http://localhost:5130
+
+GET {{Inventory_Stock_and_POS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
