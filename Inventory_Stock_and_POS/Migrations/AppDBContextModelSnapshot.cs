@@ -22,6 +22,35 @@ namespace Inventory_Stock_and_POS.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("Inventory_Stock_and_POS.Models.Brand", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("Created_at")
+                        .HasColumnType("datetime")
+                        .HasColumnName("Created_at");
+
+                    b.Property<string>("Description")
+                        .HasColumnType("varchar(500)")
+                        .HasColumnName("Description");
+
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("bit")
+                        .HasColumnName("IsActive");
+
+                    b.Property<string>("Name")
+                        .HasColumnType("varchar(100)")
+                        .HasColumnName("BrandName");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("TblBrand");
+                });
+
             modelBuilder.Entity("Inventory_Stock_and_POS.Models.Category", b =>
                 {
                     b.Property<int>("Id")

@@ -292,3 +292,4 @@ D:\Delverlp Project\ASP.NET\Backend_POS\Inventory_Stock_and_POS\obj\Debug\net8.0
 D:\Delverlp Project\ASP.NET\Backend_POS\Inventory_Stock_and_POS\obj\Debug\net8.0\Inventory_Stock_and_POS.pdb
 D:\Delverlp Project\ASP.NET\Backend_POS\Inventory_Stock_and_POS\obj\Debug\net8.0\Inventory_Stock_and_POS.genruntimeconfig.cache
 D:\Delverlp Project\ASP.NET\Backend_POS\Inventory_Stock_and_POS\obj\Debug\net8.0\ref\Inventory_Stock_and_POS.dll
+D:\Delverlp Project\ASP.NET\Backend_POS\Inventory_Stock_and_POS\obj\Debug\net8.0\Inventory_Stock_and_POS.sourcelink.json

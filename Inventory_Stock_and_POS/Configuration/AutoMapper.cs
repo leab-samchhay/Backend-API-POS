@@ -24,6 +24,9 @@ public class AutoMapper : Profile
         CreateMap<UserResDto , User>().ReverseMap();
         CreateMap<LoginReqDto, User>().ReverseMap();
         CreateMap<RegisterReqDto, User>().ReverseMap();
+        
+        CreateMap<BrandResDto, Brand>().ReverseMap();
+        CreateMap<BrandReqDto, Brand>().ReverseMap();
     }
     
 }

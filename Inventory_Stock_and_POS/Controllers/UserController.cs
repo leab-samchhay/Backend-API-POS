@@ -1,5 +1,6 @@
 ﻿
 using Inventory_Stock_and_POS.DTOs.Requests;
+using Inventory_Stock_and_POS.Helpers;
 using Inventory_Stock_and_POS.Services.Interface;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -13,6 +14,13 @@ public class UserController : ControllerBase
     public UserController(IUserService service)
     {
         _service = service;
+    }
+    
+    [HttpGet("get-byPage")]
+    public async Task<IActionResult> GetByPageAsync(int pageNumber = 1, int pageSize = 10)
+    {
+        var data  = await _service.GetByPageAsync(pageNumber, pageSize);
+        return ApiResponse.Success(data);
     }
 
     // [Authorize]

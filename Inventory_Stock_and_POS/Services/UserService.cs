@@ -4,6 +4,7 @@ using System.Text;
 using AutoMapper;
 using Inventory_Stock_and_POS.DTOs.Requests;
 using Inventory_Stock_and_POS.DTOs.Responses;
+using Inventory_Stock_and_POS.Helpers;
 using Inventory_Stock_and_POS.Models;
 using Inventory_Stock_and_POS.Repositorys.Interface;
 using Inventory_Stock_and_POS.Services.Interface;
@@ -31,6 +32,19 @@ public class UserService : IUserService
         _mapper = mapper;
         _configuration = configuration;
         _passwordHasher = passwordHasher;
+    }
+
+    public async Task<PagedResult<UserResDto>> GetByPageAsync(int pageNumber, int pageSize)
+    {
+        var data = await _repository.GetByPageAsync(pageNumber, pageSize);
+        return new PagedResult<UserResDto>
+        {
+            PageNumber = data.PageNumber,
+            PageSize = data.PageSize,
+            TotalPages = data.TotalPages,
+            TotalRecords = data.TotalRecords,
+            Data = _mapper.Map<List<UserResDto>>(data.Data)
+        };
     }
     
     public async Task<List<UserResDto>> GetAllUsers()

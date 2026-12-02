@@ -1,6 +1,7 @@
 ﻿using AutoMapper;
 using Inventory_Stock_and_POS.DTOs.Requests;
 using Inventory_Stock_and_POS.DTOs.Responses;
+using Inventory_Stock_and_POS.Helpers;
 using Inventory_Stock_and_POS.Models;
 using Inventory_Stock_and_POS.Repositorys.Interface;
 using Inventory_Stock_and_POS.Services.Interface;
@@ -16,6 +17,20 @@ public class CategoryService : ICategoryService
     {
         _repository = repository;
         _mapper = mapper;
+    }
+
+    public async Task<PagedResult<CategoryResDto>> GetByPageAsync(int pageNumber, int pageSize)
+    {
+        var category = await _repository.GetByPageAsync(pageNumber, pageSize);
+        return new PagedResult<CategoryResDto>
+        {
+            PageNumber = category.PageNumber,
+            PageSize = category.PageSize,
+            TotalPages = category.TotalPages,
+            TotalRecords = category.TotalRecords,
+            Data = _mapper.Map<List<CategoryResDto>>(category.Data)
+
+        };
     }
     public async Task<List<CategoryResDto>> GetAllCategoriesAsync()
     {

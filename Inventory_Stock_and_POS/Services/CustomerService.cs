@@ -1,6 +1,7 @@
 using AutoMapper;
 using Inventory_Stock_and_POS.DTOs.Requests;
 using Inventory_Stock_and_POS.DTOs.Responses;
+using Inventory_Stock_and_POS.Helpers;
 using Inventory_Stock_and_POS.Models;
 using Inventory_Stock_and_POS.Repositorys.Interface;
 using Inventory_Stock_and_POS.Services.Interface;
@@ -16,6 +17,19 @@ public class CustomerService : ICustomerService
     {
         _repository = repository;
         _mapper = mapper;
+    }
+
+    public async Task<PagedResult<CustomerResDto>> GetByPageAsync(int pageNumber, int pageSize)
+    {
+        var customers = await _repository.GetByPageAsync(pageNumber, pageSize);
+        return new PagedResult<CustomerResDto>
+        {
+            PageNumber = customers.PageNumber,
+            PageSize = customers.PageSize,
+            TotalPages = customers.TotalPages,
+            TotalRecords = customers.TotalRecords,
+            Data = _mapper.Map<List<CustomerResDto>>(customers.Data)
+        };
     }
     public async Task<List<CustomerResDto>> GetAllAsync()
     {

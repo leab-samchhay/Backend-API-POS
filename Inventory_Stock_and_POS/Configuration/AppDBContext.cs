@@ -15,4 +15,6 @@ public class AppDBContext : DbContext
     public DbSet<Supplier> TblSupplier { get; set; }
     public DbSet<Purchase> TblPurchase { get; set; }
     public DbSet<User> TblUser { get; set; }
+    public DbSet<Brand> TblBrand { get; set; }
+    
 }

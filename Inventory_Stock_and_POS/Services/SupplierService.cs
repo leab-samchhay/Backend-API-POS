@@ -2,6 +2,7 @@
 using Azure.Core;
 using Inventory_Stock_and_POS.DTOs.Requests;
 using Inventory_Stock_and_POS.DTOs.Responses;
+using Inventory_Stock_and_POS.Helpers;
 using Inventory_Stock_and_POS.Models;
 using Inventory_Stock_and_POS.Repositorys.Interface;
 using Inventory_Stock_and_POS.Services.Interface;
@@ -17,6 +18,19 @@ public class SupplierService : ISupplierService
     {
         _repository = repository;
         _mapper = mapper;
+    }
+
+    public async Task<PagedResult<SupplierResDto>> GetByPageAsync(int pageNumber, int pageSize)
+    {
+        var supplier = await _repository.GetByPageAsync(pageNumber, pageSize);
+        return new PagedResult<SupplierResDto>
+        {
+            PageNumber = supplier.PageNumber,
+            PageSize = supplier.PageSize,
+            TotalPages = supplier.TotalPages,
+            TotalRecords = supplier.TotalRecords,
+            Data = _mapper.Map<List<SupplierResDto>>(supplier.Data)
+        };
     }
     public async Task<List<SupplierResDto>> GetAllSuppliers()
     {

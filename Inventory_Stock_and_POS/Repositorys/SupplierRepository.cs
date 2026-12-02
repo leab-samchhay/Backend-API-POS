@@ -1,4 +1,5 @@
 ﻿using Inventory_Stock_and_POS.Configuration;
+using Inventory_Stock_and_POS.Helpers;
 using Inventory_Stock_and_POS.Models;
 using Inventory_Stock_and_POS.Repositorys.Interface;
 using Microsoft.EntityFrameworkCore;
@@ -11,6 +12,12 @@ public class SupplierRepository : ISupplierRepository
     public SupplierRepository(AppDBContext context)
     {
         _context = context;
+    }
+
+    public async Task<PagedResult<Supplier>> GetByPageAsync(int pageNumber = 1, int pageSize = 10)
+    {
+        var data = await _context.TblSupplier.ToPageResultAsync(pageNumber, pageSize);
+        return data;
     }
     public async Task<List<Supplier>> GetAllSuppliers()
     {
