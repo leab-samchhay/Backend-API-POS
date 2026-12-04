@@ -27,6 +27,12 @@ public class AutoMapper : Profile
         
         CreateMap<BrandResDto, Brand>().ReverseMap();
         CreateMap<BrandReqDto, Brand>().ReverseMap();
+        
+        CreateMap<UnitResDto, Unit>().ReverseMap();
+        CreateMap<UnitReqDto, Unit>().ReverseMap();
+        
+        CreateMap<BranchCompanyResDto, BranchCompany>().ReverseMap();
+        CreateMap<BranchCompanyReqDto, BranchCompany>().ReverseMap();
     }
     
 }

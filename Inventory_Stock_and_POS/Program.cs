@@ -110,6 +110,12 @@ builder.Services.AddScoped<PasswordHasher<User>>();
 
 builder.Services.AddScoped<IBrandRepository, BrandRepository>();
 builder.Services.AddScoped<IBrandService, BrandService>();
+
+builder.Services.AddScoped<IUnitRepository, UnitRepository>();
+builder.Services.AddScoped<IUnitService, UnitService>();
+
+builder.Services.AddScoped<IBranchCompanyRepository, BranchCompanyRepository>();
+builder.Services.AddScoped<IBranchCompanyService, BranchCompanyService>();
 // ====================================================================================================
 
 var app = builder.Build();

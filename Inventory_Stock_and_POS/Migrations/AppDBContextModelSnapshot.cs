@@ -22,6 +22,47 @@ namespace Inventory_Stock_and_POS.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("Inventory_Stock_and_POS.Models.BranchCompany", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Address")
+                        .HasColumnType("varchar(255)")
+                        .HasColumnName("Address");
+
+                    b.Property<string>("BranchCode")
+                        .HasColumnType("varchar(50)")
+                        .HasColumnName("BranchCode");
+
+                    b.Property<string>("BranchName")
+                        .HasColumnType("varchar(150)")
+                        .HasColumnName("BranchName");
+
+                    b.Property<string>("City")
+                        .HasColumnType("varchar(50)")
+                        .HasColumnName("City");
+
+                    b.Property<string>("Email")
+                        .HasColumnType("varchar(100)")
+                        .HasColumnName("Email");
+
+                    b.Property<string>("Phone")
+                        .HasColumnType("varchar(100)")
+                        .HasColumnName("Phone");
+
+                    b.Property<string>("State")
+                        .HasColumnType("varchar(50)")
+                        .HasColumnName("State");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("TblBranchCompany");
+                });
+
             modelBuilder.Entity("Inventory_Stock_and_POS.Models.Brand", b =>
                 {
                     b.Property<int>("Id")
@@ -193,6 +234,27 @@ namespace Inventory_Stock_and_POS.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Supplier");
+                });
+
+            modelBuilder.Entity("Inventory_Stock_and_POS.Models.Unit", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Abbreviation")
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("Abbreviation");
+
+                    b.Property<string>("UnitName")
+                        .HasColumnType("nvarchar(100)")
+                        .HasColumnName("UnitName");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("TblUnit");
                 });
 
             modelBuilder.Entity("Inventory_Stock_and_POS.Models.User", b =>

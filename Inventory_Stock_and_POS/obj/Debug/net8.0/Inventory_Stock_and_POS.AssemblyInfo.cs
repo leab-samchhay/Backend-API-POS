@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Inventory_Stock_and_POS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2985750e204f54971d3443e7d579a8eda3143852")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14d7f01efb1ed8138bb3ab7f7972408abbd99e89")]
 [assembly: System.Reflection.AssemblyProductAttribute("Inventory_Stock_and_POS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Inventory_Stock_and_POS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
